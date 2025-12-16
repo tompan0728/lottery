@@ -1,25 +1,24 @@
 <!doctype html>
-</html>
-</body>
-  <script src="/static/js/wheel.js"></script>
-  <script src="/static/js/storage.js"></script>
-
-  </main>
-    </section>
-      <!-- 轉盤容器（SVG/Canvas/DOM） -->
-    <section id="wheel-canvas">
-    <p>轉盤頁面範本。轉盤動畫與抽獎邏輯放在 <code>/static/js/wheel.js</code>。</p>
-  <main id="app">
-
-  </header>
-    <h1>幸運轉盤</h1>
-  <header>
-<body>
-</head>
-  <link rel="stylesheet" href="/static/css/style.css">
-  <title>幸運轉盤</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta charset="utf-8">
+<html lang="zh">
 <head>
-<html lang="zh-Hant">
+  <meta charset="utf-8" />
+  <title>轉盤抽獎</title>
+</head>
+<body>
+  <h1>轉盤抽獎</h1>
+
+  <canvas id="wheelCanvas" width="400" height="400" style="border:1px solid #ccc;"></canvas>
+  <div>
+    <button id="spinBtn">開始抽</button>
+  </div>
+
+  <div id="wheelResult" style="margin-top: 1rem; display: none;">
+    <p>抽中金額：<span id="resultAmount"></span></p>
+    <button id="confirmAmountBtn">確認</button>
+    <button id="cancelAmountBtn">取消</button>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/wheel.js') }}"></script>
+</body>
+</html>
 

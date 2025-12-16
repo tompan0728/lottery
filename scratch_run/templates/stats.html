@@ -1,27 +1,36 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>統計</title>
-  <link rel="stylesheet" href="/static/css/style.css">
+  <meta charset="utf-8" />
+  <title>統計資料</title>
 </head>
 <body>
-  <header>
-    <h1>遊戲統計</h1>
-  </header>
+  <h1>統計</h1>
 
-  <main id="app">
-    <p>統計頁範本：顯示玩家分數、抽獎結果、以及簡單圖表（可選）。資料來源為 LocalStorage。</p>
-    <section id="stats-panel">
-      <!-- 例如：
-           <ul id="player-stats"></ul>
-      -->
-    </section>
-  </main>
+  <section id="stationsStats">
+    <h2>站別統計</h2>
+    <div id="stationsList">
+      <!-- 每個站別的統計卡 -->
+    </div>
+  </section>
 
-  <script src="/static/js/storage.js"></script>
-  <script src="/static/js/game.js"></script>
+  <section id="playersStats">
+    <h2>玩家統計</h2>
+    <div id="playersList">
+      <!-- 每位玩家的總計 -->
+    </div>
+  </section>
+
+  <section id="overallStats">
+    <h2>全體統計</h2>
+    <div id="overall">
+      <!-- 總站數、總金額等 -->
+    </div>
+  </section>
+
+  <button id="resetBtn">重置資料</button>
+
+  <script src="{{ url_for('static', filename='js/stats.js') }}"></script>
 </body>
 </html>
 

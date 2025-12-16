@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <title>玩家設定</title>
+</head>
+<body>
+  <h1>玩家設定</h1>
+
+  <div id="playersContainer">
+    <!-- 動態產生的玩家輸入欄位會放在這裡 -->
+  </div>
+
+  <button id="addPlayerBtn">新增玩家</button>
+  <button id="savePlayersBtn">開始遊戲</button>
+
+  <div id="playersError" style="color: red; display: none;"></div>
+
+  <script src="{{ url_for('static', filename='js/players.js') }}"></script>
+</body>
+</html>
+

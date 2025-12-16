@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <title>遊戲主頁</title>
+</head>
+<body>
+  <h1>站別遊戲</h1>
+
+  <label>站名：
+    <input type="text" id="stationName" placeholder="輸入站名" />
+  </label>
+  <button id="drawAmountBtn">紀錄</button>
+
+  <div id="playerEarningsSection" style="display: none;">
+    <h2>玩家輸入賺取金額</h2>
+    <div id="playerEarningsContainer">
+      <!-- 動態產生玩家輸入欄位 -->
+    </div>
+    <button id="completeStationBtn">完成本站</button>
+      <button id="statisticsStationBtn">統計</button>
+  </div>
+
+  <div id="gameError" style="color: red; display: none;"></div>
+
+  <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
+
