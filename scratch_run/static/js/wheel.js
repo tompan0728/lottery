@@ -15,11 +15,11 @@ document.addEventListener('DOMContentLoaded', function () {
   spinBtn.addEventListener('click', function () {
   // 固定金額 + 權重設定（之後你只要改 weight）
   const prizeConfig = [
-    { amount: 100, weight: 20 },   // TODO: 填權重
-    { amount: 200, weight: 20 },
-    { amount: 500, weight: 20 },
+    { amount: 100, weight: 10 },   // TODO: 填權重
+    { amount: 200, weight: 30 },
+    { amount: 500, weight: 35 },
     { amount: 1000, weight: 20 },
-    { amount: 2000, weight: 20 }
+    { amount: 2000, weight: 5 }
   ];
 
   // 計算權重總和

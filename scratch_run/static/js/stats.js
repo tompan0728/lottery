@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const playersList = document.getElementById('playersList');
   const overall = document.getElementById('overall');
   const resetBtn = document.getElementById('resetBtn');
+  const returnBtn = document.getElementById('returnBtn');
 
   function getStations() {
     const raw = localStorage.getItem(LS_STATIONS);
@@ -56,7 +57,9 @@ document.addEventListener('DOMContentLoaded', function () {
     localStorage.clear();
     renderStats();
   });
-
+  returnBtn.addEventListener('click', function () {
+    window.location.href = '/wheel';
+  });
   // 初始化
   renderStats();
 });
